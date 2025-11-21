@@ -1,0 +1,563 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dicolabuilders Restoration Expert | Frederick, MD Roofing & Remodeling</title>
+    <!-- Load Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Google Font - Inter -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@100..900&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --primary-color: #ff6801; /* Bright Orange */
+            --dark-text: #1f2937; /* Dark Gray/Black */
+        }
+        body {
+            font-family: 'Inter', sans-serif;
+            color: var(--dark-text);
+            scroll-behavior: smooth;
+        }
+        .section-title {
+            position: relative;
+            display: inline-block;
+            padding-bottom: 0.5rem;
+        }
+        .section-title::after {
+            content: '';
+            position: absolute;
+            left: 0;
+            bottom: 0;
+            width: 50%;
+            height: 4px;
+            background-color: var(--primary-color);
+            border-radius: 9999px;
+        }
+        /* Custom smooth scrolling logic for anchors */
+        .nav-link {
+            cursor: pointer;
+        }
+        /* Style for counter elements */
+        .stat-number {
+            font-size: 3rem;
+            line-height: 1;
+            font-weight: 800;
+            color: var(--primary-color);
+        }
+    </style>
+</head>
+<body class="bg-gray-50">
+
+    <!-- Header & Navigation -->
+    <header class="sticky top-0 z-50 bg-white shadow-lg">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-20">
+                <!-- Company Name (Replaces Logo) -->
+                <a href="#home" class="text-2xl font-bold text-[var(--primary-color)] tracking-tight">
+                    Dicolabuilders Restoration Expert
+                </a>
+                
+                <!-- Desktop Nav -->
+                <nav class="hidden md:flex space-x-8">
+                    <a href="#services" class="nav-link text-gray-600 hover:text-[var(--primary-color)] transition duration-150 ease-in-out font-medium">Services</a>
+                    <a href="#projects" class="nav-link text-gray-600 hover:text-[var(--primary-color)] transition duration-150 ease-in-out font-medium">Projects</a>
+                    <a href="#about" class="nav-link text-gray-600 hover:text-[var(--primary-color)] transition duration-150 ease-in-out font-medium">Why Choose Us</a>
+                    <a href="#testimonials" class="nav-link text-gray-600 hover:text-[var(--primary-color)] transition duration-150 ease-in-out font-medium">Testimonials</a>
+                    <a href="#contact" class="nav-link text-gray-600 hover:text-[var(--primary-color)] transition duration-150 ease-in-out font-medium">Contact</a>
+                </nav>
+
+                <!-- Call to Action Button -->
+                <a href="tel:2403443044" class="hidden md:inline-flex items-center justify-center px-4 py-2 border border-transparent text-sm font-medium rounded-lg shadow-md text-white bg-[var(--primary-color)] hover:bg-[#e85e00] transition duration-300 ease-in-out transform hover:scale-105">
+                    Call Today: (240) 344-3044
+                </a>
+
+                <!-- Mobile Menu Button -->
+                <button id="menu-button" class="md:hidden p-2 rounded-md text-gray-600 hover:text-[var(--primary-color)] hover:bg-gray-100 focus:outline-none focus:ring-2 focus:ring-inset focus:ring-[var(--primary-color)]">
+                    <svg class="h-6 w-6" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16" />
+                    </svg>
+                </button>
+            </div>
+        </div>
+
+        <!-- Mobile Menu (Hidden by default) -->
+        <div id="mobile-menu" class="md:hidden hidden bg-white border-t border-gray-200">
+            <div class="px-2 pt-2 pb-3 space-y-1 sm:px-3">
+                <a href="#services" class="nav-link block px-3 py-2 rounded-md text-base font-medium text-gray-700 hover:bg-gray-50">Services</a>
+                <a href="#projects" class="nav-link block px-3 py-2 rounded-md text-base font-medium text-gray-700 hover:bg-gray-50">Projects</a>
+                <a href="#about" class="nav-link block px-3 py-2 rounded-md text-base font-medium text-gray-700 hover:bg-gray-50">Why Choose Us</a>
+                <a href="#testimonials" class="nav-link block px-3 py-2 rounded-md text-base font-medium text-gray-700 hover:bg-gray-50">Testimonials</a>
+                <a href="#contact" class="nav-link block px-3 py-2 rounded-md text-base font-medium text-gray-700 hover:bg-gray-50">Contact</a>
+                <a href="tel:2403443044" class="block w-full text-center px-3 py-2 mt-2 rounded-lg text-base font-medium text-white bg-[var(--primary-color)] hover:bg-[#e85e00]">
+                    Call Now: (240) 344-3044
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <!-- Hero Section - Changed to a dark gray background for high contrast -->
+        <section id="home" class="relative bg-gray-900"> 
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-20 lg:py-32">
+                <div class="text-center text-white">
+                    <h1 class="text-4xl sm:text-5xl lg:text-6xl font-extrabold tracking-tight mb-4">
+                        Maryland’s Trusted Roofing & Remodeling Contractors
+                    </h1>
+                    <!-- Adjusted text color from blue-200 to gray-300 -->
+                    <p class="mt-3 text-xl sm:text-2xl text-gray-300 max-w-4xl mx-auto">
+                        Experience the Art of Home Transformation with the expert **construction services in Frederick MD** and surrounding areas.
+                    </p>
+                    <div class="mt-10 flex justify-center space-x-3">
+                        <a href="#services" class="inline-flex items-center justify-center px-8 py-3 border border-transparent text-base font-medium rounded-lg text-white bg-[var(--primary-color)] hover:bg-[#e85e00] shadow-xl transition duration-300 ease-in-out transform hover:scale-105">
+                            Explore Our Services
+                        </a>
+                        <!-- Changed border from white to primary-color for better visibility on dark background -->
+                        <a href="#contact" class="inline-flex items-center justify-center px-8 py-3 border-2 border-[var(--primary-color)] text-base font-medium rounded-lg text-white hover:bg-[var(--primary-color)] hover:text-white transition duration-300 ease-in-out">
+                            Get a Free Estimate
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- What We Do / Services Section -->
+        <section id="services" class="py-16 sm:py-24 bg-white">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="text-center">
+                    <p class="text-lg font-medium text-[var(--primary-color)]">What We Do</p>
+                    <h2 class="section-title text-3xl font-bold tracking-tight sm:text-4xl text-[var(--dark-text)] mx-auto">
+                        Our Comprehensive Remodeling & Restoration Services
+                    </h2>
+                    <p class="mt-4 text-xl text-gray-600 max-w-3xl mx-auto">
+                        From expert **Roofing Services** to complete **Basement Finishing in Frederick MD**, we manage every phase of your home improvement project.
+                    </p>
+                </div>
+                
+                <!-- Service Grid -->
+                <div class="mt-12 grid grid-cols-1 gap-8 md:grid-cols-2 lg:grid-cols-3">
+                    
+                    <!-- Service Card 1: Roofing -->
+                    <div class="bg-gray-100 p-8 rounded-xl shadow-lg hover:shadow-2xl transition duration-300 transform hover:-translate-y-1 border-t-4 border-[var(--primary-color)]">
+                        <span class="text-4xl font-extrabold text-[var(--primary-color)] block mb-3">01</span>
+                        <!-- KEYWORD LINKED: Roofing Services -->
+                        <h3 class="text-2xl font-semibold mb-3 text-[var(--dark-text)]">
+                            <a href="http://dicolarestoration.com/" target="_blank" class="hover:underline text-[var(--primary-color)]">Roofing Services</a>
+                        </h3>
+                        <p class="text-gray-700">Providing durable, weather-resistant installations, repairs, and replacements. We handle all roofing systems to protect your investment.</p>
+                    </div>
+
+                    <!-- Service Card 2: Siding and Window -->
+                    <div class="bg-gray-100 p-8 rounded-xl shadow-lg hover:shadow-2xl transition duration-300 transform hover:-translate-y-1 border-t-4 border-[var(--primary-color)]">
+                        <span class="text-4xl font-extrabold text-[var(--primary-color)] block mb-3">02</span>
+                        <!-- Replaced secondary color text with dark text -->
+                        <h3 class="text-2xl font-semibold mb-3 text-[var(--dark-text)]">Siding and Window</h3>
+                        <p class="text-gray-700">Enhance curb appeal and boost energy efficiency with professional **Siding and Window** upgrades and installation.</p>
+                    </div>
+
+                    <!-- Service Card 3: Kitchen -->
+                    <div class="bg-gray-100 p-8 rounded-xl shadow-lg hover:shadow-2xl transition duration-300 transform hover:-translate-y-1 border-t-4 border-[var(--primary-color)]">
+                        <span class="text-4xl font-extrabold text-[var(--primary-color)] block mb-3">03</span>
+                        <h3 class="text-2xl font-semibold mb-3 text-[var(--dark-text)]">Custom Kitchen Design</h3>
+                        <p class="text-gray-700">Creating modern, functional **Kitchen remodelling** spaces with custom cabinetry, smart layouts, and quality finishes.</p>
+                    </div>
+
+                    <!-- Service Card 4: Bathroom -->
+                    <div class="bg-gray-100 p-8 rounded-xl shadow-lg hover:shadow-2xl transition duration-300 transform hover:-translate-y-1 border-t-4 border-[var(--primary-color)]">
+                        <span class="text-4xl font-extrabold text-[var(--primary-color)] block mb-3">04</span>
+                        <h3 class="text-2xl font-semibold mb-3 text-[var(--dark-text)]">Custom Bathroom Design</h3>
+                        <p class="text-gray-700">Offering spa-like **Bathroom remodelling** designs with elegant fixtures and the highest attention to detail.</p>
+                    </div>
+
+                    <!-- Service Card 5: Basement -->
+                    <div class="bg-gray-100 p-8 rounded-xl shadow-lg hover:shadow-2xl transition duration-300 transform hover:-translate-y-1 border-t-4 border-[var(--primary-color)]">
+                        <span class="text-4xl font-extrabold text-[var(--primary-color)] block mb-3">05</span>
+                        <!-- KEYWORD LINKED: Basement Finishing -->
+                        <h3 class="text-2xl font-semibold mb-3 text-[var(--dark-text)]">
+                            <a href="http://dicolarestoration.com/" target="_blank" class="hover:underline text-[var(--primary-color)]">Basement Finishing</a>
+                        </h3>
+                        <p class="text-gray-700">Turning underutilized areas into beautiful, functional living spaces. The experts for **Basement remodeling in frederick, MD**.</p>
+                    </div>
+
+                    <!-- Service Card 6: General Contracting -->
+                    <div class="bg-gray-100 p-8 rounded-xl shadow-lg hover:shadow-2xl transition duration-300 transform hover:-translate-y-1 border-t-4 border-[var(--primary-color)]">
+                        <span class="text-4xl font-extrabold text-[var(--primary-color)] block mb-3">06</span>
+                        <h3 class="text-2xl font-semibold mb-3 text-[var(--dark-text)]">Flooring & General Contracting</h3>
+                        <p class="text-gray-700">Full-service **General contracting** including **Flooring**, **Plumbing**, and **Electrical** work for seamless project completion.</p>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- About Our Company & Differentiators -->
+        <section id="about" class="py-16 sm:py-24 bg-gray-100 border-t border-b border-gray-200">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="lg:grid lg:grid-cols-2 lg:gap-16 items-center">
+                    
+                    <!-- Text Content -->
+                    <div class="mb-10 lg:mb-0">
+                        <p class="text-lg font-medium text-[var(--primary-color)]">About Our Company</p>
+                        <h2 class="section-title text-3xl font-bold tracking-tight sm:text-4xl text-[var(--dark-text)]">
+                            We’re Committed to Roofing Excellence and Home Restoration
+                        </h2>
+                        <p class="mt-4 text-base text-gray-700">
+                            For over **15 years**, Dicolabuilders Restoration Expert has built a reputation for honesty, precision, and exceptional service in Frederick, MD. We don’t just fix roofs, we build long-term relationships based on trust and transparency. We’ve proudly completed over **3,200 projects** and served thousands of satisfied Maryland homeowners. Our mission is simple: to deliver excellence in every aspect of **home remodeling and restoration in Maryland**.
+                        </p>
+                        
+                        <!-- Differentiators List -->
+                        <ul class="mt-6 space-y-3 text-gray-700">
+                            <li class="flex items-start">
+                                <span class="text-[var(--primary-color)] mr-2 mt-1">✓</span>
+                                Professional and certified **roofing experts**.
+                            </li>
+                            <li class="flex items-start">
+                                <span class="text-[var(--primary-color)] mr-2 mt-1">✓</span>
+                                Transparent pricing and no hidden fees for your **Garage Remodeling Contractors in Frederick, MD** needs.
+                            </li>
+                            <li class="flex items-start">
+                                <span class="text-[var(--primary-color)] mr-2 mt-1">✓</span>
+                                We work with 32k partners to ensure the highest quality materials and service.
+                            </li>
+                        </ul>
+                    </div>
+
+                    <!-- Differentiators Grid -->
+                    <div class="space-y-6">
+                        <!-- Removed secondary color from text and border-l-4 -->
+                        <div class="bg-white p-6 rounded-xl shadow-lg hover:shadow-xl transition duration-300 border-l-4 border-[var(--primary-color)]">
+                            <h3 class="text-xl font-semibold text-[var(--dark-text)] mb-2 flex items-center">
+                                <!-- Replaced secondary color text with primary color text -->
+                                <svg class="w-6 h-6 text-[var(--primary-color)] mr-3" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 16v1a3 3 0 003 3h10a3 3 0 003-3v-1m-4-4l-4 4m0 0l-4-4m4 4V4" /></svg>
+                                Quality Materials
+                            </h3>
+                            <p class="text-gray-600">From asphalt shingles and metal roofing systems to vinyl and fiber cement siding, every product we use meets the highest industry standards for durability, appearance, and energy efficiency.</p>
+                        </div>
+                        <div class="bg-white p-6 rounded-xl shadow-lg hover:shadow-xl transition duration-300 border-l-4 border-[var(--primary-color)]">
+                            <h3 class="text-xl font-semibold text-[var(--dark-text)] mb-2 flex items-center">
+                                <!-- Replaced secondary color text with primary color text -->
+                                <svg class="w-6 h-6 text-[var(--primary-color)] mr-3" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 3v2m6-2v2M9 19v2m6-2v2M5 10H3m2 4H3m18-4h-2m2 4h-2M7 19h10a2 2 0 002-2V7a2 2 0 00-2-2H7a2 2 0 00-2 2v10a2 2 0 002 2z" /></svg>
+                                Expert Engineer
+                            </h3>
+                            <p class="text-gray-600">We combine deep **construction services** knowledge with modern technology to deliver flawless craftsmanship — no shortcuts, no compromises. Ask us about **Drywall Installation services in Frederick MD**.</p>
+                        </div>
+                        <div class="bg-white p-6 rounded-xl shadow-lg hover:shadow-xl transition duration-300 border-l-4 border-[var(--primary-color)]">
+                            <h3 class="text-xl font-semibold text-[var(--dark-text)] mb-2 flex items-center">
+                                <!-- Replaced secondary color text with primary color text -->
+                                <svg class="w-6 h-6 text-[var(--primary-color)] mr-3" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8v4m0 4h.01M21 12a9 9 0 11-18 0 9 9 0 0118 0z" /></svg>
+                                Quality Maintenance
+                            </h3>
+                            <p class="text-gray-600">We offer scheduled maintenance programs to keep your **roofing**, **siding**, and exterior systems performing at their best year-round.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Project Statistics Section - Changed background from blue to dark gray -->
+        <section class="py-16 bg-gray-900">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="grid grid-cols-2 md:grid-cols-4 gap-8 text-center text-white">
+                    <div class="flex flex-col items-center">
+                        <span class="stat-number text-white">1500+</span>
+                        <p class="text-xl font-medium mt-2">Project Completed</p>
+                    </div>
+                    <div class="flex flex-col items-center">
+                        <span class="stat-number text-white">8562+</span>
+                        <p class="text-xl font-medium mt-2">Satisfied Clients</p>
+                    </div>
+                    <div class="flex flex-col items-center">
+                        <span class="stat-number text-white">450+</span>
+                        <p class="text-xl font-medium mt-2">Experienced Staff</p>
+                    </div>
+                    <div class="flex flex-col items-center">
+                        <span class="stat-number text-white">38</span>
+                        <p class="text-xl font-medium mt-2">Awards Won</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+        
+        <!-- Latest Projects Section -->
+        <section id="projects" class="py-16 sm:py-24 bg-white">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="text-center">
+                    <p class="text-lg font-medium text-[var(--primary-color)]">Latest Projects</p>
+                    <h2 class="section-title text-3xl font-bold tracking-tight sm:text-4xl text-[var(--dark-text)] mx-auto">
+                        Explore Our Latest Home Transformations
+                    </h2>
+                    <p class="mt-4 text-xl text-gray-600">
+                        See examples of our quality craftsmanship in **Basement Finishing Projects**, Kitchen Remodels, and **Roofing Restorations**.
+                    </p>
+                </div>
+
+                <div class="mt-12 grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+                    <!-- Project V1 - Placeholder Images Used - Changed placeholder colors from blue to orange/dark -->
+                    <div class="group relative overflow-hidden rounded-xl shadow-lg">
+                        <img src="https://placehold.co/600x400/1f2937/FFFFFF?text=Kitchen+Remodel" alt="Modern Kitchen Transformations" class="w-full h-64 object-cover transition duration-500 group-hover:scale-110">
+                        <div class="absolute inset-0 bg-black bg-opacity-40 group-hover:bg-opacity-60 transition duration-300 flex items-end">
+                            <div class="p-4 text-white">
+                                <p class="text-sm font-light">Projects V1</p>
+                                <h3 class="text-xl font-semibold">Modern Kitchen Transformations</h3>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Project V2 -->
+                    <div class="group relative overflow-hidden rounded-xl shadow-lg">
+                        <img src="https://placehold.co/600x400/ff6801/FFFFFF?text=Bathroom+Renovation" alt="Bathroom Renovations" class="w-full h-64 object-cover transition duration-500 group-hover:scale-110">
+                        <div class="absolute inset-0 bg-black bg-opacity-40 group-hover:bg-opacity-60 transition duration-300 flex items-end">
+                            <div class="p-4 text-white">
+                                <p class="text-sm font-light">Projects V2</p>
+                                <h3 class="text-xl font-semibold">Bathroom Renovations</h3>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Project V3 -->
+                    <div class="group relative overflow-hidden rounded-xl shadow-lg">
+                        <img src="https://placehold.co/600x400/1f2937/FFFFFF?text=Roofing+Restoration" alt="Roofing Restorations" class="w-full h-64 object-cover transition duration-500 group-hover:scale-110">
+                        <div class="absolute inset-0 bg-black bg-opacity-40 group-hover:bg-opacity-60 transition duration-300 flex items-end">
+                            <div class="p-4 text-white">
+                                <p class="text-sm font-light">Projects V3</p>
+                                <h3 class="text-xl font-semibold">Roofing Restorations</h3>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Project V4 -->
+                    <div class="group relative overflow-hidden rounded-xl shadow-lg">
+                        <img src="https://placehold.co/600x400/ff6801/FFFFFF?text=Basement+Finishing" alt="Basement Finishing Projects" class="w-full h-64 object-cover transition duration-500 group-hover:scale-110">
+                        <div class="absolute inset-0 bg-black bg-opacity-40 group-hover:bg-opacity-60 transition duration-300 flex items-end">
+                            <div class="p-4 text-white">
+                                <p class="text-sm font-light">Projects V4</p>
+                                <h3 class="text-xl font-semibold">Basement Finishing Projects</h3>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="mt-12 text-center">
+                    <!-- Replaced secondary color background with primary color -->
+                    <a href="#" class="inline-flex items-center justify-center px-6 py-3 border border-transparent text-base font-medium rounded-lg text-white bg-[var(--primary-color)] hover:bg-[#e85e00] shadow-md transition duration-300 ease-in-out">
+                        View All Projects
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Testimonials Section -->
+        <section id="testimonials" class="py-16 sm:py-24 bg-gray-100">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="text-center">
+                    <p class="text-lg font-medium text-[var(--primary-color)]">Our Testimonial</p>
+                    <h2 class="section-title text-3xl font-bold tracking-tight sm:text-4xl text-[var(--dark-text)] mx-auto">
+                        What Some of Our Respected Happy Clients Say
+                    </h2>
+                </div>
+                
+                <div class="mt-12 grid grid-cols-1 md:grid-cols-3 gap-8">
+                    <!-- Testimonial 1 (Robert T.) -->
+                    <div class="bg-white p-6 rounded-xl shadow-lg border-t-4 border-[var(--primary-color)]">
+                        <p class="text-lg italic text-gray-700">“They handled everything from inspection to installation — absolutely seamless process! Highly recommend for **Roofing** work.”</p>
+                        <div class="mt-4 pt-4 border-t border-gray-100">
+                            <p class="font-bold text-[var(--dark-text)]">Robert T.</p>
+                            <!-- Replaced secondary color text with primary color text -->
+                            <p class="text-sm text-[var(--primary-color)]">Satisfied Client (General Contracting)</p>
+                        </div>
+                    </div>
+                    <!-- Testimonial 2 (Sophie D.) -->
+                    <div class="bg-white p-6 rounded-xl shadow-lg border-t-4 border-[var(--primary-color)]">
+                        <p class="text-lg italic text-gray-700">“Dicolabuilders repaired our leaking roof quickly and professionally. The team was knowledgeable, and the price was fair. Trustworthy **Roofing Expert**.”</p>
+                        <div class="mt-4 pt-4 border-t border-gray-100">
+                            <p class="font-bold text-[var(--dark-text)]">Sophie D.</p>
+                            <!-- Replaced secondary color text with primary color text -->
+                            <p class="text-sm text-[var(--primary-color)]">Satisfied Client (Roofing Expert)</p>
+                        </div>
+                    </div>
+                    <!-- Testimonial 3 (Sarah J.) -->
+                    <div class="bg-white p-6 rounded-xl shadow-lg border-t-4 border-[var(--primary-color)]">
+                        <p class="text-lg italic text-gray-700">“We love our new kitchen remodel! Dicolabuilders transformed our space beautifully. Excellent craftsmanship and attention to detail on our **Kitchen remodelling** project.”</p>
+                        <div class="mt-4 pt-4 border-t border-gray-100">
+                            <p class="font-bold text-[var(--dark-text)]">Sarah J.</p>
+                            <!-- Replaced secondary color text with primary color text -->
+                            <p class="text-sm text-[var(--primary-color)]">Satisfied Client (Remodeling)</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact & Map Section -->
+        <section id="contact" class="py-16 sm:py-24 bg-white">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="text-center mb-12">
+                    <h2 class="section-title text-3xl font-bold tracking-tight sm:text-4xl text-[var(--dark-text)] mx-auto">
+                        Contact Us & Find Our Location
+                    </h2>
+                    <p class="mt-4 text-xl text-gray-600">
+                        We serve homeowners across Frederick, Hagerstown, Gaithersburg, Germantown, and all surrounding Maryland areas.
+                    </p>
+                </div>
+                
+                <div class="grid grid-cols-1 lg:grid-cols-3 gap-12">
+                    
+                    <!-- Contact Info & Hours -->
+                    <div class="lg:col-span-1 space-y-8">
+                        <div class="bg-gray-50 p-6 rounded-xl shadow-lg">
+                            <!-- Replaced secondary color text with dark text -->
+                            <h3 class="text-2xl font-semibold mb-4 text-[var(--dark-text)]">Business Hours</h3>
+                            <dl class="space-y-2 text-gray-700">
+                                <div class="flex justify-between border-b border-gray-200 pb-1"><dt>Monday - Friday</dt><dd class="font-medium">8 AM – 5 PM</dd></div>
+                                <div class="flex justify-between border-b border-gray-200 pb-1"><dt>Saturday</dt><dd class="font-medium">9 AM – 3 PM</dd></div>
+                                <div class="flex justify-between"><dt>Sunday</dt><dd class="font-medium text-red-600">Closed</dd></div>
+                            </dl>
+                            <p class="mt-4 text-sm text-gray-500">
+                                Schedule your free consultation today for your next **Bathroom remodelling** project.
+                            </p>
+                        </div>
+                        
+                        <div class="bg-gray-50 p-6 rounded-xl shadow-lg">
+                            <!-- Replaced secondary color text with dark text -->
+                            <h3 class="text-2xl font-semibold mb-4 text-[var(--dark-text)]">Contact Details</h3>
+                            <div class="space-y-4">
+                                <div class="flex items-start">
+                                    <span class="flex-shrink-0 text-[var(--primary-color)] mr-3"><svg class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z" /></svg></span>
+                                    <div><p class="font-medium text-gray-900">Phone</p><a href="tel:2403443044" class="text-[var(--dark-text)] hover:text-[var(--primary-color)] transition">(240) 344-3044</a></div>
+                                </div>
+                                <div class="flex items-start">
+                                    <span class="flex-shrink-0 text-[var(--primary-color)] mr-3"><svg class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 8l7.864 4.136a3 3 0 002.272 0L21 8m-2-5a2 2 0 00-2-2H5a2 2 0 00-2 2v14a2 2 0 002 2h14a2 2 0 002-2V5a2 2 0 00-2-2z" /></svg></span>
+                                    <div><p class="font-medium text-gray-900">Email</p><a href="mailto:Dicolabuilders@gmail.com" class="text-[var(--dark-text)] hover:text-[var(--primary-color)] transition">Dicolabuilders@gmail.com</a></div>
+                                </div>
+                                <div class="flex items-start">
+                                    <span class="flex-shrink-0 text-[var(--primary-color)] mr-3"><svg class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z" /><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z" /></svg></span>
+                                    <div><p class="font-medium text-gray-900">Office Address</p><p class="text-[var(--dark-text)]">112 alessandra cort Apartment 140, Frederick, MD 21701</p></div>
+                                </div>
+                                <!-- Website Link -->
+                                <div class="flex items-start">
+                                    <span class="flex-shrink-0 text-[var(--primary-color)] mr-3"><svg class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14" /></svg></span>
+                                    <div><p class="font-medium text-gray-900">Website</p><a href="http://dicolarestoration.com/" target="_blank" rel="noopener noreferrer" class="text-[var(--dark-text)] hover:text-[var(--primary-color)] transition">dicolarestoration.com</a></div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Google Map -->
+                    <div class="lg:col-span-2 rounded-xl shadow-2xl overflow-hidden h-96">
+                        <!-- Generic Map Embed for Frederick, MD -->
+                        <iframe 
+                            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d155498.4060855325!2d-77.53123689694488!3d39.46736630456673!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x89c927f1ce628669%3A0x67396ec87cf18987!2sFrederick%2C%20MD!5e0!3m2!1sen!2sus!4v1700684000000!5m2!1sen!2sus" 
+                            width="100%" 
+                            height="100%" 
+                            style="border:0;" 
+                            allowfullscreen="" 
+                            loading="lazy" 
+                            referrerpolicy="no-referrer-when-downgrade"
+                            title="Google Map of Frederick, MD Area"
+                        ></iframe>
+                    </div>
+                </div>
+            </div>
+        </section>
+        
+        <!-- CTA Footer Band -->
+        <section class="bg-[var(--primary-color)] py-12">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col md:flex-row justify-between items-center text-center md:text-left">
+                <h2 class="text-2xl sm:text-3xl font-bold text-white mb-4 md:mb-0">
+                    Your trusted **General contracting** partner in Frederick Maryland.
+                </h2>
+                <a href="tel:2403443044" class="inline-flex items-center justify-center px-6 py-3 border border-transparent text-base font-medium rounded-lg text-[var(--dark-text)] bg-white hover:bg-gray-200 shadow-lg transition duration-300 ease-in-out transform hover:scale-105">
+                    Call Today for a Free Estimate
+                </a>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Footer with SEO Keywords -->
+    <!-- Changed footer background to a slightly lighter dark gray for readability -->
+    <footer class="bg-gray-800 text-white"> 
+        <div class="max-w-7xl mx-auto py-8 px-4 sm:px-6 lg:px-8">
+            <div class="md:flex md:justify-between md:items-start text-center md:text-left">
+                <!-- Contact Summary -->
+                <div class="mb-6 md:mb-0">
+                    <!-- Name instead of inverted logo -->
+                    <p class="text-xl font-bold text-[var(--primary-color)] mb-3">Dicolabuilders Restoration Expert</p> 
+                    <p class="text-sm text-gray-400">112 alessandra cort Apartment 140, Frederick, MD 21701</p>
+                    <p class="text-sm text-gray-400">P: <a href="tel:2403443044" class="hover:text-[var(--primary-color)]">(240) 344-3044</a> | W: <a href="http://dicolarestoration.com/" target="_blank" rel="noopener noreferrer" class="hover:text-[var(--primary-color)]">dicolarestoration.com</a></p>
+                    <p class="text-sm text-gray-400">E: <a href="mailto:Dicolabuilders@gmail.com" class="hover:text-[var(--primary-color)]">Dicolabuilders@gmail.com</a></p>
+                </div>
+
+                <!-- Footer Links/Sitemap -->
+                <div class="space-y-4 md:space-y-0 md:flex md:space-x-10">
+                    <div>
+                        <h4 class="font-semibold text-[var(--primary-color)] mb-2">Service Areas</h4>
+                        <ul class="space-y-1 text-sm text-gray-400">
+                            <li>Frederick, MD</li>
+                            <li>Hagerstown, MD</li>
+                            <li>Gaithersburg, MD</li>
+                            <li>Germantown, MD</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+
+            <!-- SEO Keyword Section (Subtle and non-spammy) -->
+            <div class="mt-8 pt-6 border-t border-gray-700 text-center">
+                <p class="text-xs text-gray-500 max-w-4xl mx-auto">
+                    Expert services include: **construction services in Frederick MD**, **Garage Remodeling Contractors in Frederick, MD**, **Drywall Installation services in Frederick MD**, **Basement Finishing in Frederick MD**, **Kitchen remodelling**, **Bathroom remodelling**, and full property **Restoration**.
+                </p>
+            </div>
+
+            <p class="mt-4 text-xs text-gray-400 text-center">&copy; 2024 Dicolabuilders Restoration Expert. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            const menuButton = document.getElementById('menu-button');
+            const mobileMenu = document.getElementById('mobile-menu');
+            const navLinks = document.querySelectorAll('.nav-link');
+
+            // 1. Mobile Menu Toggle
+            menuButton.addEventListener('click', () => {
+                mobileMenu.classList.toggle('hidden');
+            });
+
+            // 2. Smooth Scrolling and Mobile Menu Close
+            navLinks.forEach(link => {
+                link.addEventListener('click', function(e) {
+                    const targetId = this.getAttribute('href');
+                    if (targetId.startsWith('#')) {
+                        e.preventDefault();
+                        const targetElement = document.querySelector(targetId);
+                        if (targetElement) {
+                            // Close mobile menu if open
+                            if (!mobileMenu.classList.contains('hidden')) {
+                                mobileMenu.classList.add('hidden');
+                            }
+                            
+                            // Perform smooth scroll
+                            window.scrollTo({
+                                top: targetElement.offsetTop - 80, // Offset for fixed header height (20 units * 4 = 80px)
+                                behavior: 'smooth'
+                            });
+                        }
+                    }
+                });
+            });
+
+            // 3. Set up the initial scroll position based on hash (if applicable)
+            if (window.location.hash) {
+                const targetId = window.location.hash;
+                const targetElement = document.querySelector(targetId);
+                if (targetElement) {
+                    // Slight delay to ensure layout is stable before scrolling
+                    setTimeout(() => {
+                        window.scrollTo({
+                            top: targetElement.offsetTop - 80, 
+                            behavior: 'smooth'
+                        });
+                    }, 100);
+                }
+            }
+        });
+    </script>
+</body>
+</html>
